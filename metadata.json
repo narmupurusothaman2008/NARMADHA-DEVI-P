@@ -1,0 +1,6 @@
+{
+  "name": "Student Attendance Management System",
+  "description": "Student Attendance Management System for Mahendra Engineering College — Department of Information Technology (Second Year – B Section).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
